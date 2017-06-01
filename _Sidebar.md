@@ -1,3 +1,3 @@
 [Download Plugin Binaries](https://dev.bukkit.org/projects/minecordbot-bukkit/files)
 
-[Website](https://cyrien.us)
+[Developer's Website](https://cyrien.us)
