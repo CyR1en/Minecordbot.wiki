@@ -17,3 +17,9 @@ Everything you need to configure MineCordBot is located in it's plugin directory
 
 ## Commands
 A list of commands that you can use can be found on the [Commands](https://github.com/CyR1en/Minecordbot-v2/wiki/Commands) page.
+
+## Permissions
+An explaination of how Permission Levels work, as well as a list of in-game nodes can be found on the [Permissions](https://github.com/CyR1en/Minecordbot-v2/wiki/Permissions) page.
+
+## Compatibility
+A list of known plugins that both work, or do not, with MineCordBot is available on the [Compatibility](https://github.com/CyR1en/Minecordbot-v2/wiki/Compatibility) page.
