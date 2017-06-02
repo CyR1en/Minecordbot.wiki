@@ -2,7 +2,7 @@
 MineCordBot is compatible with most plugins. However, sometimes things need to be patched in for the general quality of life of another plugin - or as a feature request.
 
 ## Requesting Compatibility Patches
-There is a dedicated channel on [The Discord](https://discord.gg/YnhQUbb) related to feature requests, simply mention it there and we'll see what is possible.
+There is a dedicated channel on [The Discord](https://discord.gg/YnhQUbb) related to feature requests, simply mention it there and we'll see what is possible. Alternatively, you can fork the project and hack on the compatibility yourself - though we would love if you shared your changes with a Pull Request.
 
 ## Supported 3rd Party plugins
 Here is a list of supported plugins. It's not complete, but these _have_ been confirmed to work, or have had a patch made just for them. If you find that any of these do not work, please [submit a bug report](https://dev.bukkit.org/projects/minecordbot-bukkit/issues).
