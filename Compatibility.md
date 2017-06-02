@@ -11,6 +11,7 @@ Here is a list of supported plugins. It's not complete, but these _have_ been co
 |:---:|:---:|:---:|
 | [PermissionsEX](https://dev.bukkit.org/projects/permissionsex) | 2.0.0+ | Added ability to use {rank} in `message_prefix_minecraft` |
 | [ChatWithStaff](https://www.spigotmc.org/resources/chatwithstaff-chat-with-your-staff-in-private.25182/) | 1.1.0 | Will not broadcast over Non-Moderator Discord Channels |
+| [Multiverse](https://www.spigotmc.org/resources/multiverse-core.390/) | 2.0.5 | Added {world} prefix that grabs Multiverse alias |
 
 ## Unsuported plugins
 For various reasons, a plugin may remain unsupported for some time, or we may not have the means to make a hotfix or patch. Either way, it's important to know what doesn't work.
