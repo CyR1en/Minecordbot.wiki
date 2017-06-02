@@ -1,0 +1,1 @@
+MineCordBot &copy; 2017 Ethan Bacurio
