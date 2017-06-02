@@ -78,7 +78,7 @@ The bot will try to delete it's responses from the Discord chat, providing a cle
 While 'true', the bot will try to check for updates against the latest released version. This is disabled in the default configuration.
 
 #### localization: [String]
-Defines the language used by the bot. Currently, only English ("en") and Polish ("pl") are implemented.
+Defines the language used by the bot. Currently supported languages are: English (en) and Polish ("pl").
 
 #### message_format: [String]
 Defines how messages originating from discord will be displayed. Refer to [This Chart](http://ess.khhq.net/mc/) for formatting codes.
