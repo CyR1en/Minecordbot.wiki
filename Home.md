@@ -13,7 +13,7 @@ It covers things such as:
 * And installing the plugin to the Minecraft server
 
 ## Building from Source
-You can build MineCordBot from source, if you wish. This may let you use features not offered in a release or prerelease. [Build Instructions](https://github.com/CyR1en/Minecordbot-v2/wiki/Building-from-Source)
+You can build MineCordBot from source, if you wish. This may let you use features not offered in a release or prerelease. If you find a bug, please let us know. [Build Instructions](https://github.com/CyR1en/Minecordbot-v2/wiki/Building-from-Source)
 
 ## Configuration
 Everything you need to configure MineCordBot is located in it's plugin directory on your Minecraft Server. Configuration instructions can be found on the [Configuration](https://github.com/CyR1en/Minecordbot-v2/wiki/Configuration) page.
