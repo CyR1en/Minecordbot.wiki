@@ -39,7 +39,7 @@ git clone https://github.com/CyR1en/Minecordbot-v2.git
         * You might need to call as `/bin/bash gradlew build`
         * If your distribution does not use bash as it's shell, try `/bin/sh gradlew build`
 1. Grab the built "Shaded" jar (`./build/libs/MineCordBot-2.*.*-Shaded.jar`) and place it in your test server's *plugins* folder.
-1. Refer to the [Configuration]() and test the build.
+1. Refer to the [Installation Page](https://github.com/CyR1en/Minecordbot-v2/wiki/Installation) and test the build.
 1. Report any bugs you see on the [Discord Server](https://discord.gg/BxESKQv)
 
 ## Known Issues
