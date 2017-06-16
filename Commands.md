@@ -32,7 +32,7 @@ Arguments:
   * List bound channels or bind/unbind a text channel.
 * ,prefix <discord:minecraft> [replace] <new prefix>
   * Check or edit prefixes of messages from Discord or Minecraft
-* ,permission permission <add> <perm level> <userID> | perm <remove> <userID> | perm <get> <userID>
+* ,permission permission [add] [perm level] [userID] | [remove] [userID] | [get] [userID]
   * Add, remove permission to user and get what their permission level is.
 
 _More commands to come._
