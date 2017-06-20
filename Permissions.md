@@ -1,6 +1,6 @@
 # Permissions
 ## In Discord
-MineCordBot uses a built-in permissions system to allow certain commands to execute in Discord. There are five main tiers (we've listed what we feel would be equivalent permissions inside Minecraft):
+MineCordBot uses a built-in permissions system to allow certain [commands](https://github.com/CyR1en/Minecordbot-v2/wiki/Commands) to execute in Discord. There are five main tiers (we've listed what we feel would be equivalent permissions inside Minecraft):
 * level 0: Default - Everyone has this.
 * level 1: "Moderator"
 * level 2: "Admin"
