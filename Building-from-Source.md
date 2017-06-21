@@ -5,7 +5,7 @@
 __MineCordBot__ requires __Java JDK 8__, you will need a compatible JDK installed on your system.
 #### Java JDK
 For Macintosh and Windows users, we recommend using the official [Oracle JDK](http://www.oracle.com/technetwork/java/javase/downloads/index-jsp-138363.html#javasejdk).  
-For Linux users, we recommend using the latest version of [OpenJDK](http://openjdk.java.net/install/) (Make sure you grab the package(s) marked for development.)
+For Linux users, using the latest version of [OpenJDK](http://openjdk.java.net/install/) _should_ work. (Make sure you grab the package(s) marked for development.)
 
 #### Git
 This is somewhat important, because you will need a Bash compatible terminal, and git, to run BuildTools.
@@ -44,6 +44,7 @@ git clone https://github.com/CyR1en/Minecordbot-v2.git
 
 ## Known Issues
 * Gradle will not grab all the files generated or pulled in by BuildTools when using the Linux Subsystem for Windows 10. We do not provide support for this issue, __*Please use GitBash.*__
+* Fedora 25 has issues with Security Certificates that prevent a pain-free build process. Refer to [this issue](https://github.com/CyR1en/Minecordbot-v2/issues/14) for a basic work-around.
 
 ## Automated Scripts
 There are two automated scripts available in the repository:
@@ -54,3 +55,5 @@ There are two automated scripts available in the repository:
   * For use on Linux and Mac (Right-click and select to run in terminal)
   * Can be ran on Windows with GitBash (double-click)
   * Interactive (Provides warnings, and lets you read output before closing).
+
+You may need to mark `build.sh` as an executable script, if you want to be able to double-click it from your file browser. The simplest way to do this is to use `chmod +x /path/to/build.sh` from a terminal. Some file browsers let you mark it as executable by right clicking the file and changing it's properties.
