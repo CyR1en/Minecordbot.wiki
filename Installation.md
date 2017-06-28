@@ -3,9 +3,9 @@
 MineCordBot is both a Discord bot, and a plugin for Minecraft servers. Being such, it will require configuration on both ends. Hopefully, this guide will help you get up and running smoothly
 
 #### Table of Contents
-1. [Creating the Bot User](https://github.com/CyR1en/Minecordbot-v2/wiki/Installation/#Creating_the_Bot_User)
-1. [Inviting the Bot User to your Discord Server](https://github.com/CyR1en/Minecordbot-v2/wiki/Installation/#Inviting_the_Bot_User_to_your_Discord_Server)
-1. [Installing the MineCordBot Plugin](https://github.com/CyR1en/Minecordbot-v2/wiki/Installation/#Installing_the_MineCordBot_plugin)
+1. [Creating the Bot User](https://github.com/CyR1en/Minecordbot-v2/wiki/Installation/#creating-the-bot-user)
+1. [Inviting the Bot User to your Discord Server](https://github.com/CyR1en/Minecordbot-v2/wiki/Installation/#inviting-the-bot-user-to-your-discord-server)
+1. [Installing the MineCordBot Plugin](https://github.com/CyR1en/Minecordbot-v2/wiki/Installation/#installing-the-minecordbot-plugin)
 
 ## Creating the Bot User
 
