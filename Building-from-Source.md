@@ -30,7 +30,7 @@ git clone https://github.com/CyR1en/Minecordbot-v2.git
 ## Optionally, you can switch to another branch if we set one up (ie: development, hotfix, etc.)
 # git checkout [Branch Name] 
 ```
-1. Once you have cloned the repository, you can go ahead and run the Gradle wrapper to build MineCordBot.
+2. Once you have cloned the repository, you can go ahead and run the Gradle wrapper to build MineCordBot.
     * Windows
       * Run `gradlew build` from the Windows Command Line, or...
       * In GitBash, execute `bash gradlew.sh build`
@@ -38,9 +38,9 @@ git clone https://github.com/CyR1en/Minecordbot-v2.git
       * Run `gradlew.sh build`
         * You might need to call as `/bin/bash gradlew build`
         * If your distribution does not use bash as it's shell, try `/bin/sh gradlew build`
-1. Grab the built "Shaded" jar (`./build/libs/MineCordBot-2.*.*-Shaded.jar`) and place it in your test server's *plugins* folder.
-1. Refer to the [Installation Page](https://github.com/CyR1en/Minecordbot-v2/wiki/Installation) and test the build.
-1. Report any bugs you see on the [Discord Server](https://discord.gg/BxESKQv)
+3. Grab the built "Shaded" jar (`./build/libs/MineCordBot-2.*.*-Shaded.jar`) and place it in your test server's *plugins* folder.
+4. Refer to the [Installation Page](https://github.com/CyR1en/Minecordbot-v2/wiki/Installation) and test the build.
+5. Report any bugs you see on the [Discord Server](https://discord.gg/BxESKQv)
 
 ## Known Issues
 * Gradle will not grab all the files generated or pulled in by BuildTools when using the Linux Subsystem for Windows 10. We do not provide support for this issue, __*Please use GitBash.*__
