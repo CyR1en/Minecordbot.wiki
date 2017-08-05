@@ -28,7 +28,11 @@ MineCordBot is both a Discord bot, and a plugin for Minecraft servers. Being suc
 1. Note down, or copy to a file or editor, your bot's Client ID. This will be under "App Details" at the top of the App's Dev Page.
     * You may also wish to grab your bot's Token at this time, as it will be used later for configuration.
 
-1. Copy this into your browser's address bar, replacing `BOT_ID` with your bot's _Client ID_:  `https://discordapp.com/oauth2/authorize?client_id=BOT_ID&scope=bot&permissions=204995649`
+1. Copy the link below into your browser's address bar, replacing `BOT_ID` with your bot's _Client ID_:
+     
+    ```css
+    https://discordapp.com/oauth2/authorize?client_id=BOT_ID&scope=bot&permissions=204995649
+    ```
 
 1. Click the selection menu and choose the server where you want the bot - click **Authorize**.
 
