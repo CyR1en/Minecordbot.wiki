@@ -2,7 +2,7 @@
 
 #### Table of Contents
 1. [Example File](#)
-1. [Explaination of Fields and Values](#)
+2. [Explaination of Fields and Values](##)
 
 ## Example File
 2.0.5 Default Generated File
@@ -53,7 +53,7 @@
 }
 ```
 
-# Explaination of Fields and Values
+## Explaination of Fields and Values
 The configuration file is divided into fields and values.  
 Values are separated into three different types: Array, Boolean, and String. Strings are the most basic and represent any form of alpha-numeric text. They are contained in quotation marks `""`. Booleans are either `true`, or `false` - they do not require being contained. An Array is a group of Strings separated by a coma `,`.
 
