@@ -1,7 +1,7 @@
 # Configuration
 
 #### Table of Contents
-1. [Example File](#)
+1. [Example File](https://github.com/CyR1en/Minecordbot/wiki/Configuration#example-file)
 2. [Explaination of Fields and Values](https://github.com/CyR1en/Minecordbot/wiki/Configuration#explaination-of-fields-and-values)
 
 ## Example File
