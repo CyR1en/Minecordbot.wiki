@@ -7,7 +7,8 @@ Arguments:
 <> - Required Arguments
 [] - Optional Argument
 
-* ,help [command]
+* ,help 
+  * Do <Command> help for a detailed help.
   * Lists all the commands you can do from Discord
   * Will show specific help for a given command.
 * ,setavatar <URL>
@@ -32,9 +33,16 @@ Arguments:
   * List bound channels or bind/unbind a text channel.
 * ,prefix <discord:minecraft> [replace] <new prefix>
   * Check or edit prefixes of messages from Discord or Minecraft
-* ,permission permission [add] [perm level] [userID] | [remove] [userID] | [get] [userID]
-  * Add, remove permission to user and get what their permission level is.
-
+* ,purge <number of message>
+  * Delete a certain amount of previous messages.
+* ,poll <question> or <question>|<option1>|<option2>...
+  * Make a quick poll.
+* ,spoiler <text>
+  * Make a forum style spoiler.
+* ,eval <script>
+  * Nashorn JavaScript evaluation.
+* ,shutdown
+  * Shuts the bot down.
 _More commands to come._
 
 ## Minecraft Commands
@@ -44,3 +52,7 @@ _More commands to come._
   * Reload botConfig.yml
 * /dcmd <discord command>
   * Issue a discord command from in-game.
+* /mcbsync <user id or user name>
+  * First step on MCBSync.
+* /syncconfirm <verification code>
+  * Confirmation command for MCBSync.
