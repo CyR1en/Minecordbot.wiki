@@ -8,48 +8,37 @@
 2.0.5 Default Generated File
 ```json
 {
-    "bot_token": "replace this with your bot token",
-    "client_id": "replace this with your bot's client id",
-    "owner_id": "replace this with your server owner id",
-    "trigger": ",",
-    "auto_delete_command_response": false,
-    "auto_update": false,
     "localization": "en",
+    "message_prefix_discord": "Minecraft {sender}:",
     "message_format": "&7",
-    "text_channels": [
-        "923823",
-        "3232323"
-    ],
-    "blocked_bots": [
-        "bot id's of",
-        "bots you want to prevent from message relays"
-    ],
     "blocked_command_prefix": [
         "bot command prefix",
         "that you want to prevent from message relay"
     ],
+    "owner_id": "replace this with your server owner id",
+    "default_game": "set bot's default game",
     "mod_channel": "place text channel id where you want to see messages with private message",
-    "permissions": {
-        "level_1": ["12332131231231"],
-        "level_2": ["12332131231231"],
-        "level_3": ["12332131231231"]
-    },
-    "message_prefix_discord": "Minecraft {sender}:",
-    "message_prefix_minecraft": "Discord {sender}:",
     "broadcasts": {
         "allow_incognito": false,
-        "death_event": true,
         "join_event": true,
         "leave_event": true,
-        "hide_incognito_users": false
+        "hide_incognito_users": false,
+        "death_event": true
     },
-    "command_text_channel": {
-        "misc": [" "],
-        "help": [" "],
-        "fun": [" "],
-        "info": [" "],
-        "mod": [" "]
-    }
+    "trigger": ",",
+    "oneway_mod_channel": false,
+    "auto_delete_command_response": false,
+    "client_id": "replace this with your bot's client id",
+    "message_prefix_minecraft": "Discord {sender}:",
+    "blocked_bots": [
+        "bot id's of",
+        "bots you want to prevent from message relays"
+    ],
+    "bot_token": "replace this with your bot token",
+    "text_channels": [
+        "923823",
+        "3232323"
+    ]
 }
 ```
 
@@ -95,9 +84,8 @@ Executors for bots that you don't want to be broadcasted over to the Minecraft c
 #### mod_channel: [string]
 Channel ID for a text channel that relays everything (such as commands and private messages). Enable Discord's Developer Mode (User Settings > Appearance > Advanced), right click the channel you want, and select "Copy ID" from the dropdown.
 
-#### permissions: [Arrays]
-_See [Permissions](https://github.com/CyR1en/Minecordbot-v2/wiki/Permissions) for an in-depth explaination._
-Permission levels use a user's Client ID to assign levels. Enable Discord's Developer Mode (User Settings > Appearance > Advanced), right click the User who's ID you need, and select "Copy ID" from the dropdown.
+#### oneway_mod_channel: [Boolean]
+Disable chat relay from discord to minecraft
 
 #### message_prefix_discord: [String]
 Defines the prefix used for messages originating from Minecraft will be displayed to the Discord server. You can add {rank} to display the PermissionsEX prefix, as well. (No other permission plugins supported at this time.)
