@@ -5,7 +5,7 @@
 2. [Explaination of Fields and Values](https://github.com/CyR1en/Minecordbot/wiki/Configuration#explaination-of-fields-and-values)
 
 ## Example File
-2.0.5 Default Generated File
+2.1.0 Default Generated File
 ```json
 {
     "localization": "en",
