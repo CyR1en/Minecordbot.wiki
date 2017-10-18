@@ -1,11 +1,21 @@
 # Configuration
 
 #### Table of Contents
-1. [Example Files](https://github.com/CyR1en/Minecordbot/wiki/Configuration#2.1.4-Default-Configurations)
+1. [Bot Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#Bot-Configuration)
+2. [Chat Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#Chat-Configuration)
+3. [Broadcast Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#Broadcast Configuration)
+4. [Moderator Channel Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#Moderator Channel Configuration)
 
-## 2.1.4 Default Configurations
+## Configuration Files
 
-### Bot Configuration
+When a config file have been generated or a config node have been added to one of the configurations below. The server startup will be stopped for safety. This will prevent unwanted errors to appear on your server console.
+
+## Default Configurations.
+
+#### Bot Configuration
+
+It's very important that you fill out all nodes of this configuration. Because the bot won't function properly, if the fields below are incomplete or left at default.
+
 ```yml
 # +----------------------------------------------------+
 # <                 Bot Configuration                  >
@@ -42,7 +52,7 @@ Localization: en
 Default_Game: default
 ```
 
-### Chat Configuration
+#### Chat Configuration
 ```yml
 # +----------------------------------------------------+
 # <                 Chat Configuration                 >
@@ -81,7 +91,7 @@ Blocked_Bots:
 - '123123123'
 ```
 
-### Broadcast Configuration
+#### Broadcast Configuration
 
 Some nodes takes effect on moderator channel.
 
@@ -114,7 +124,7 @@ See_ClearLag: true
 Hide_Incognito_Player: false
 ```
 
-### Moderator Channel Configuration
+#### Moderator Channel Configuration
 
 ```yml
 # +----------------------------------------------------+
