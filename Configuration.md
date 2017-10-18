@@ -1,10 +1,10 @@
 # Configuration
 
 #### Table of Contents
-1. [Bot Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#Bot-Configuration)
-2. [Chat Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#Chat-Configuration)
-3. [Broadcast Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#Broadcast Configuration)
-4. [Moderator Channel Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#Moderator Channel Configuration)
+1. [Bot Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#bot-configuration)
+2. [Chat Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#chat-configuration)
+3. [Broadcast Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#broadcast-configuration)
+4. [Moderator Channel Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#moderator-channel Configuration)
 
 ## Configuration Files
 
