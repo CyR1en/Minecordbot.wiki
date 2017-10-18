@@ -37,7 +37,7 @@ MineCordBot is both a Discord bot, and a plugin for Minecraft servers. Being suc
 1. Click the selection menu and choose the server where you want the bot - click **Authorize**.
 
 ## Installing the MineCordBot plugin
-1. Grab the latest version of the plugin from [Bukkit](https://dev.bukkit.org/projects/minecordbot-bukkit) or [Spigot](https://www.spigotmc.org/resources/minecordbot.30725/) repositories. You can also check the _announcements channel_ in our [Discord Server](https://discord.gg/bETVHje)
+1. Grab the latest version of the plugin from [Spigot](https://www.spigotmc.org/resources/minecordbot.30725/) repositories. You can also check the _announcements channel_ in our [Discord Server](https://discord.gg/bETVHje)
     * Alternatively, you can choose to [build the bot from source](https://github.com/CyR1en/Minecordbot-v2/wiki/Building-from-Source).
 
 1. Place the `MineCordBot.jar` you downloaded into your server's _plugins_ directory.
@@ -47,6 +47,6 @@ MineCordBot is both a Discord bot, and a plugin for Minecraft servers. Being suc
 1. Edit the `config.json` file (Located at /plugins/MineCordBot/config.json) to configure the bot to your liking.
     * We recommend against using Window's Notpad for working with json - [Atom](https://atom.io/), [Notepad++](https://notepad-plus-plus.org/), and [Sublime Text](http://www.sublimetext.com/) are good alternatives.
 
-1. Save, and upload (if necessary), the changed `config.json` and restart your server.
+1. Save, and upload (if necessary), the changed configurations and restart your server.
 
  You can refer to our [Configuration](https://github.com/CyR1en/Minecordbot-v2/wiki/Configuration) page for help.
