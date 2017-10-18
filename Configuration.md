@@ -1,5 +1,3 @@
-# Configuration
-
 #### Table of Contents
 1. [Bot Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#bot-configuration)
 2. [Chat Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#chat-configuration)
