@@ -1,104 +1,175 @@
 # Configuration
 
 #### Table of Contents
-1. [Example File](https://github.com/CyR1en/Minecordbot/wiki/Configuration#example-file)
-2. [Explaination of Fields and Values](https://github.com/CyR1en/Minecordbot/wiki/Configuration#explaination-of-fields-and-values)
+1. [Example Files](https://github.com/CyR1en/Minecordbot/wiki/Configuration#2.1.4-Default-Configurations)
 
-## Example File
-2.1.0 Default Generated File
-```json
-{
-    "localization": "en",
-    "message_prefix_discord": "Minecraft {sender}:",
-    "message_format": "&7",
-    "blocked_command_prefix": [
-        "bot command prefix",
-        "that you want to prevent from message relay"
-    ],
-    "owner_id": "replace this with your server owner id",
-    "default_game": "set bot's default game",
-    "mod_channel": "place text channel id where you want to see messages with private message",
-    "broadcasts": {
-        "allow_incognito": false,
-        "join_event": true,
-        "leave_event": true,
-        "hide_incognito_users": false,
-        "death_event": true
-    },
-    "trigger": ",",
-    "oneway_mod_channel": false,
-    "auto_delete_command_response": false,
-    "client_id": "replace this with your bot's client id",
-    "message_prefix_minecraft": "Discord {sender}:",
-    "blocked_bots": [
-        "bot id's of",
-        "bots you want to prevent from message relays"
-    ],
-    "bot_token": "replace this with your bot token",
-    "text_channels": [
-        "923823",
-        "3232323"
-    ]
-}
+## 2.1.4 Default Configurations
+
+### Bot Configuration
+```yml
+# +----------------------------------------------------+
+# <                 Bot Configuration                  >
+# <               All bot configuration                >
+# +----------------------------------------------------+
+
+# Bot token can be found on your
+# Discord application page.
+Bot_Token: sample.token
+
+# Bot ID, this is also known as Client ID
+# on your Discord application page.
+Bot_ID: '123123123123'
+
+# Owner ID of the owner of the bot, server, or guild.
+# You can easily get your id by right
+# clicking your self and copy id.
+# This only works when developer mode is enabled.
+# Go to settings>appearance and enable developer mode
+Owner_ID: '12312312312313'
+
+# Set of character that distinguish if it''s a command.
+Command_Trigger: '!!'
+
+# Should bot''s command responses be deleted after 5 minutes?
+Delete_Response: false
+
+# What language should the bot respond with
+Localization: en
+
+# This will be the game of the bot
+# and will be shown under the name
+# of the bot as "Playing <Default_Game>"
+Default_Game: default
 ```
 
-## Explaination of Fields and Values
-The configuration file is divided into fields and values.  
-Values are separated into three different types: Array, Boolean, and String. Strings are the most basic and represent any form of alpha-numeric text. They are contained in quotation marks `""`. Booleans are either `true`, or `false` - they do not require being contained. An Array is a group of Strings separated by a coma `,`.
+### Chat Configuration
+```yml
+# +----------------------------------------------------+
+# <                 Chat Configuration                 >
+# <              All chat configurations               >
+# +----------------------------------------------------+
 
-### Fields
+# MCBChannel ID''s of text channels you
+# want to bind Minecraft chat with
+Relay_Channels:
+- '123123123'
+- '123123123'
 
-#### bot_token: [String]
-The API Token for the bot to use. (_Refer to [Installation](https://github.com/CyR1en/Minecordbot-v2/wiki/Installation)._)
+# Formatting codes for messages coming from Discord
+Message_Format: '&7'
 
-#### client_id: [String]
-The bot's Client ID. (_Refer to [Installation](https://github.com/CyR1en/Minecordbot-v2/wiki/Installation)._)
+# Prefix of messages that came from Discord.
+# This can be formatted.
+Discord_Prefix: '&6&l[Discord] &r{role} {ename}'
 
-#### owner_id: [String]
-The owner's client id string. Enable Discord's Developer Mode (User Settings > Appearance > Advanced), right click the User who's ID you need, and select "Copy ID" from the dropdown.
+# Prefix of messages that came from Minecraft.
+Minecraft_Prefix: '[Minecraft] {erank} {ename}'
 
-#### trigger: [String]
-The character that starts all commands related to the bot. Choose something that isn't in use by another bot to prevent conflicts.
+# If a message from Discord is a command with any of the prefix
+# below. That message won''t be relayed to Minecraft.
+# You can block your own bot''s prefix
+# by placing {this} place holder.
+Blocked_Prefix:
+- '~'
+- ~~
+- '{this}'
 
-#### auto_delete_command_response: [Boolean]
-The bot will try to delete it's responses from the Discord chat, providing a cleaner look for users. Disabled by default.
+# If a message from Discord came from any of the Bots below.
+# That message won''t be relayed to Minecraft.
+Blocked_Bots:
+- '123123123'
+- '123123123'
+```
 
-#### auto_update: [Boolean]
-While 'true', the bot will try to check for updates against the latest released version. This is disabled in the default configuration.
+### Broadcast Configuration
 
-#### localization: [String]
-Defines the language used by the bot. Currently supported languages are: English (en) and Polish ("pl").
+Some nodes takes effect on moderator channel.
 
-#### message_format: [String]
-Defines how messages originating from discord will be displayed. Refer to [This Chart](http://ess.khhq.net/mc/) for formatting codes.
+```yml
+# +----------------------------------------------------+
+# <              Broadcast Configuration               >
+# <            All broadcast configuration             >
+# <           Some nodes below will also be            >
+# <             effective to Mod Channels              >
+# +----------------------------------------------------+
 
-#### text_channels: [Array]
-Channel IDs for which the bot attempts to bind itself to. Enable Discord's Developer Mode (User Settings > Appearance > Advanced), right click the channel you want, and select "Copy ID" from the dropdown.
+# Will broadcast from other plugins be relayed to Discord?
+See_Plugin_Broadcast: true
 
-#### blocked_bots: [Array]
-Client IDs of bots that you don't want to have relayed to the Minecraft server. Commands will still execute. Enable Discord's Developer Mode (User Settings > Appearance > Advanced), right click the Bot for the ID you need, and select "Copy ID" from the dropdown.
+# Will player join event broadcast be relayed to Discord??
+See_Player_Join: true
 
-#### blocked_command_prefix: [Array]
-Executors for bots that you don't want to be broadcasted over to the Minecraft chat, for commands such as a music bot or a rank lookup.
+# Will player quit event broadcast be relayed to Discord?
+See_Player_Quit: true
 
-#### mod_channel: [string]
-Channel ID for a text channel that relays everything (such as commands and private messages). Enable Discord's Developer Mode (User Settings > Appearance > Advanced), right click the channel you want, and select "Copy ID" from the dropdown.
+# Will player death event broadcast be relayed to Discord?
+See_Player_Death: true
 
-#### oneway_mod_channel: [Boolean]
-Disable chat relay from discord to minecraft
+# Will ClearLag broadcasts be relayed to Discord?
+See_ClearLag: true
 
-#### message_prefix_discord: [String]
-Defines the prefix used for messages originating from Minecraft will be displayed to the Discord server. You can add {rank} to display the PermissionsEX prefix, as well. (No other permission plugins supported at this time.)
+# Do players with minecordbot.incognito
+# permission be hidden from
+# Join/Quit broadcast that are being relayed to Discord.
+Hide_Incognito_Player: false
+```
 
-#### message_prefix_minecraft: [String]
-Defines the prefix used for messages originating from Discord will be displayed to the Minecraft server. Does not include color formatting (see `message_format`).
+### Moderator Channel Configuration
 
-#### broadcasts
-You can tell the bot if you want certain events broadcasted or not. These are all booleans.
-* join_event, leave_event, death_event
-  * Pretty self explainatory
-* hide_incognito_users
-  * enables or disables the join and leave event for players that have the permission `minecordbot.incognito.*`
+```yml
+# +----------------------------------------------------+
+# <             Mod Channel Configuration              >
+# <           All mod channel configuration            >
+# +----------------------------------------------------+
 
-#### command_text_channel
-Allows you to bind certain command types to specific text channels. (Optional)
+# ID of the text channel you want to make as a mod channel
+# Leave it blank if you don''t want a mod channel
+Mod_Channels:
+- '123123123'
+- '123123123'
+
+# Do you want to prevent messages that
+# are being sent on the mod channel
+# to be relayed to Minecraft?
+One_Way: false
+
+# Do you want to see in-game chat on a mod channel?
+See_Chat: true
+
+# Will player join event broadcast be relayed to Mod MCBChannel?
+See_Player_Join: true
+
+# Will player quit event broadcast be relayed to Mod MCBChannel?
+See_Player_Quit: true
+
+# Will player death event broadcast be relayed to Mod MCBChannel?
+See_Player_Death: true
+
+# Do you want to see commands that
+# are being executed on a mod channel?
+See_Commands: true
+
+# Do you want to see messages that
+# have been cancelled by other plugin?
+# Cancelled messages are considered
+# a private message
+See_Cancelled_Chats: true
+
+# Do you want to see player chat that
+# have been GriefPrevention soft muted.
+See_GriefPrevention_SoftMute: true
+
+# Do you want to see mcMMO Admin chat?
+See_mcMMO_Admin_Chat: true
+
+# Do you want to see mcMMO Party chat?
+See_mcMMO_Party_Chat: true
+
+# Do you want to see fake join/leave messages
+# from SuperVanish on a mod channel?
+# Will be marked "(Vanish)"
+See_SV: true
+
+# Do you want to see broadcasts on a mod channel?
+See_Broadcast: true
+```
