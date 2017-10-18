@@ -10,6 +10,8 @@
 
 When a config file have been generated or a config node have been added to one of the configurations below. The server startup will be stopped for safety. This will prevent unwanted errors to appear on your server console.
 
+All configuration files provides very informative comments on each nodes. Those comments are straight forward and should be able to explain what the nodes are and what values you need to place.
+
 ### Default Configurations
 
 #### Bot Configuration
