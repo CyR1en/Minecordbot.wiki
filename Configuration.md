@@ -4,7 +4,7 @@
 1. [Bot Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#bot-configuration)
 2. [Chat Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#chat-configuration)
 3. [Broadcast Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#broadcast-configuration)
-4. [Moderator Channel Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#moderator-channel Configuration)
+4. [Moderator Channel Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration#moderator-channel-configuration)
 
 ## Configuration Files
 
