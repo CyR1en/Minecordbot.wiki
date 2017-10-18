@@ -13,7 +13,7 @@ Here is a list of supported plugins. It's not complete, but these _have_ been co
 | [ChatWithStaff](https://www.spigotmc.org/resources/chatwithstaff-chat-with-your-staff-in-private.25182/) | 1.1.0 | Will not broadcast over Non-Moderator Discord Channels |
 | [Multiverse](https://www.spigotmc.org/resources/multiverse-core.390/) | 2.0.5 | Added {world} prefix that grabs Multiverse alias |
 | [SuperVanish](https://www.spigotmc.org/resources/supervanish-be-invisible.1331/) | 5.10.1+ | Hide join/quit. Configurable support|
-| [mcMMO] (www.spigotmc.org/resources/mcmmo.2445/) | 1.5.09-SNAPSHOT + | Added mcMMO admin/party chat support |
+| [mcMMO](www.spigotmc.org/resources/mcmmo.2445/) | 1.5.09-SNAPSHOT + | Added mcMMO admin/party chat support |
 
 ## Unsuported plugins
 For various reasons, a plugin may remain unsupported for some time, or we may not have the means to make a hotfix or patch. Either way, it's important to know what doesn't work.
