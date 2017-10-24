@@ -2,7 +2,7 @@
 This wiki will help you configure, install, and troubleshoot issues with MineCordBot. If you have any issues, check the [Bug Tracker](https://dev.bukkit.org/projects/minecordbot-bukkit/issues) and the [Discord Server](https://discord.gg/bETVHje).
 
 ## What is MineCordBot?
-MineCordBot is a plugin for Bukkit-based Minecraft servers (Spigot, CraftBukkit, etc.), and Discord. It allows Discord and Minecraft users to communicate with each other. It also allows logging commands, private chats and more on your Discord server. Users with the proper access can also send commands to the Minecraft server via the Discord.
+MineCordBot is a plugin for Bukkit-based Minecraft servers (Spigot, CraftBukkit, etc.), and Discord. It allows Discord and Minecraft users to communicate with each other. It also allows logging commands, private chats and more on your Discord server. Users with the proper access can also send commands to the Minecraft server from Discord.
 
 ## Installation
 Installation of MineCordBot is pretty straight forward. Instructions can be found on the  [Installation](https://github.com/CyR1en/Minecordbot-v2/wiki/Installation) page.
