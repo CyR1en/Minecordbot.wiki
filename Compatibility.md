@@ -25,3 +25,4 @@ For various reasons, a plugin may remain unsupported for some time, or we may no
 |:---:|:---:|
 | [TownyChat](http://towny.palmergames.com/towny/townychat/) | Some text channels that should remain private are relayed to any bound channels. `Support coming soon`|
 | [HeroChat 5](https://www.spigotmc.org/resources/herochat.19264/) ([and 6](https://www.spigotmc.org/resources/herochat-minecraft-chat-channels-50-off-for-1-12-release.34305/)) | Some text channels that should remain private are relayed to any bound channels. |
+| [Venture Chat](https://www.spigotmc.org/resources/venturechat.771/) | Some text channels that should remain private are relayed to any mound channels. |
