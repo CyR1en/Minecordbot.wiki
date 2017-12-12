@@ -44,7 +44,7 @@ MineCordBot is both a Discord bot, and a plugin for Minecraft servers. Being suc
 
 1. Start or Restart your server to generate MineCordBot's files.
 
-1. Edit the `config.json` file (Located at /plugins/MineCordBot/config.json) to configure the bot to your liking.
+1. Edit the configuration files (Located at /plugins/MineCordBot) to configure the bot to your liking.
     * We recommend against using Window's Notpad for working with json - [Atom](https://atom.io/), [Notepad++](https://notepad-plus-plus.org/), and [Sublime Text](http://www.sublimetext.com/) are good alternatives.
 
 1. Save, and upload (if necessary), the changed configurations and restart your server.
