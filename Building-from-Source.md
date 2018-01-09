@@ -46,13 +46,13 @@ git clone https://github.com/CyR1en/Minecordbot-v2.git
 * Gradle will not grab all the files generated or pulled in by BuildTools when using the Linux Subsystem for Windows 10. We do not provide support for this issue, __*Please use GitBash.*__
 
 ## Automated Scripts
-There are two automated scripts available in the repository:
+There are two automated scripts available in the repository that wrap arround the *gradle.sh* - they are optional.
 * *build.bat*
   * For use on Windows Exclusively
   * Non-interactive (Will run and close)
 * *build.sh*
-  * For use on Linux and Mac (Right-click and select to run in terminal)
-  * Can be ran on Windows with GitBash (double-click)
-  * Interactive (Provides warnings, and lets you read output before closing).
-
-You may need to mark `build.sh` as an executable script, if you want to be able to double-click it from your file browser. The simplest way to do this is to use `chmod +x /path/to/build.sh` from a terminal. Some file browsers let you mark it as executable by right clicking the file and changing it's properties.
+  * For use on Linux and Mac with a BASH-compatible shell.  
+    * May need to be marked as an executable, depending on the system. (See the [chmod manpage](http://manpages.org/chmod).)
+  * Can be ran on Windows through GitBash
+  * Requires user intervention to exit when finished.
+    * Allows reading the output if launched from a Graphical interface.
