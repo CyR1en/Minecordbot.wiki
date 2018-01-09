@@ -44,7 +44,7 @@ There are two automated scripts available in the repository that wrap around the
     * Allows reading the output if launched from a Graphical interface.
 
 ## BuildTools Instructions
-> Since Minecordbot Version 2.2.0, __BuildTools is no longer required__. Versions prior to this release require Spigot's [BuildTools](https://www.spigotmc.org/wiki/buildtools/) to be ran at least once, against the Spigot 1.12 (`--rev 1.12.1`.) Please see the documentation linked.
+> Since Minecordbot Version 2.2.0, __Spigot's BuildTools is no longer required__. Versions prior to this release required BuildTools to be ran at least once, against the Spigot 1.12 (`--rev 1.12.1`.) Please see the documentation linked: [BuildTools Wiki](https://www.spigotmc.org/wiki/buildtools/).
 
 ## Known Issues
 * Gradle will not grab all the files generated or pulled in by BuildTools when using the Windows Linux Subsystem.
