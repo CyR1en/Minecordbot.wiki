@@ -18,7 +18,7 @@ Linux users can [check here](https://www.spigotmc.org/wiki/buildtools/#linux), b
 MineCordBot also requires [BuildTools.jar](https://www.spigotmc.org/wiki/buildtools/) to be ran at least once, against the latest version, in order to build. Currently MineCordBot builds against the 1.12 branch. In your terminal (GitBash on Windows), navigate to the directory with BuildTools.jar and type: `java -jar BuildTools.jar --rev 1.12`
 
 ###### Note
-See [Known Issues](https://github.com/CyR1en/Minecordbot-v2/wiki/Building_from_Source#Known_Issues) before running BuildTools or building MineCordBot.
+See [Known Issues](https://github.com/CyR1en/Minecordbot-v2/wiki/Building-from-Source#Known_Issues) before running BuildTools or building MineCordBot.
 
 ## Building MineCordBot
 To build MineCordBot, assuming you have all the prerequisites checked, simply clone (or download an archive of) the repository to your local drive. After that, you will need to run the build through the Gradle wrapper included.
