@@ -44,7 +44,6 @@ git clone https://github.com/CyR1en/Minecordbot-v2.git
 
 ## Known Issues
 * Gradle will not grab all the files generated or pulled in by BuildTools when using the Linux Subsystem for Windows 10. We do not provide support for this issue, __*Please use GitBash.*__
-* Fedora 25 has issues with Security Certificates that prevent a pain-free build process. Refer to [this issue](https://github.com/CyR1en/Minecordbot-v2/issues/14) for a basic work-around.
 
 ## Automated Scripts
 There are two automated scripts available in the repository:
