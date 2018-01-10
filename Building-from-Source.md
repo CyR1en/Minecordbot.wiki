@@ -1,4 +1,4 @@
-Before you start building, please take note of our [known issues](https://github.com/CyR1en/Minecordbot/wiki/Building-from-Source#known-issues).
+> Before you start building, please take note of our [known issues](https://github.com/CyR1en/Minecordbot/wiki/Building-from-Source#known-issues).
 
 ## Dependencies
 The only dependencies for building Minecordbot are the following:
