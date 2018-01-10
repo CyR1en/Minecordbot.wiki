@@ -1,4 +1,7 @@
-**[Download Plugin Binaries](https://github.com/CyR1en/Minecordbot/releases)  
-[Check out the Latest Release](https://github.com/CyR1en/Minecordbot/releases)  
-[Developer's Discord](https://discord.gg/bETVHje)  
-[Developer's Site](https://cyrien.us/)**
+**[Bukkit Repo (Slow)](https://dev.bukkit.org/projects/minecordbot)**  
+**[MCB Releases](https://github.com/CyR1en/Minecordbot/releases)**  
+**[My Discord Server](https://discord.gg/bETVHje)**  
+---
+**[My Portfolio](https://cyrien.us/)**  
+**[ExperiencedFlight](https://github.com/CyR1en/ExperiencedFlight)**  
+**[Auri (Music Bot)](https://github.com/CyR1en/Project-Auri)**
