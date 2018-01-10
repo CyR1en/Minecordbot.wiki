@@ -16,9 +16,9 @@ Below is a list of current commands, and the permission that is required to run 
 |    setusername   |      Owner     |
 |      shutdown    |      Owner     |
 |       eval       |      Owner     |
-| minecraftcommand | None, but Admin if not synced|
+| minecraftcommand | None, but Admin if not synced |
 |      reload      |      Admin     |
-|    textchannel   |      Admin (except when listing)|
+|    textchannel   |      Admin (except when listing) |
 |       purge      |      Admin     |
 |      spoiler     |      Admin     |
 |       poll       |      Admin     |
@@ -34,4 +34,4 @@ Permission Nodes for the in-game commands are as follows:
 | minecordbot.reload | /minecordbot reload |
 | minecordbot.dcmd | /dcmd |
 | minecordbot.discordsync | allows players to use /mcbsync and /syncconfirm |
-| minecordbot.incognito | No Command; hides event messages (leave/join) from Discord about the player|
+| minecordbot.incognito | No Command; hides event messages (leave/join) from Discord about the player |

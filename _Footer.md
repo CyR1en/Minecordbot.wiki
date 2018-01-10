@@ -1,1 +1,1 @@
-MineCordBot &copy;2017 Ethan Bacurio
+MineCordBot &copy; 2016-2018 Ethan Bacurio

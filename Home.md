@@ -8,9 +8,9 @@ MineCordBot is a plugin for Bukkit-based Minecraft servers (Spigot, CraftBukkit,
 Installation of MineCordBot is pretty straight forward. Instructions can be found on the  [Installation](https://github.com/CyR1en/Minecordbot/wiki/Installation) page.
 
 It covers things such as:
-* Creating the Discord App
-* Creating a Bot User for the App
-* And installing the plugin to the Minecraft server
+*   Creating the Discord App
+*   Creating a Bot User for the App
+*   And installing the plugin to the Minecraft server
 
 ## Configuration
 Configuration instructions are on the [Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration) page.

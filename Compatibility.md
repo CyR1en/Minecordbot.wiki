@@ -9,20 +9,20 @@ Here is a list of supported plugins. It's not complete, but these _have_ been co
 
 | Plugin | MCB Version | Notes |
 |:---:|:---:|:---:|
-| [Vault](https://www.spigotmc.org/resources/vault.41918/) | 1.6.1+ | Use Vault for prefixes etc.|
+| [Vault](https://www.spigotmc.org/resources/vault.41918/) | 1.6.1+ | Use Vault for prefixes etc. |
 | [PermissionsEX](https://dev.bukkit.org/projects/permissionsex) | 2.0.0+ | Added ability to use {rank} in `message_prefix_minecraft` |
 | [ChatWithStaff](https://www.spigotmc.org/resources/chatwithstaff-chat-with-your-staff-in-private.25182/) | 1.1.0 | Will not broadcast over Non-Moderator Discord Channels |
 | [Multiverse](https://www.spigotmc.org/resources/multiverse-core.390/) | 2.0.5 | Added {world} prefix that grabs Multiverse alias |
-| [SuperVanish](https://www.spigotmc.org/resources/supervanish-be-invisible.1331/) | 5.10.1+ | Hide join/quit. Configurable support|
+| [SuperVanish](https://www.spigotmc.org/resources/supervanish-be-invisible.1331/) | 5.10.1+ | Hide join/quit. Configurable support |
 | [mcMMO](www.spigotmc.org/resources/mcmmo.2445/) | 1.5.09-SNAPSHOT + | Added mcMMO admin/party chat support |
 | [FactionChat](https://www.spigotmc.org/resources/factionchat.13562/) | 1.10.7+ | Hide private chats |
-| [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/) | 16.7.1+ | Configurable visibility for soft-muted players|
- 
+| [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/) | 16.7.1+ | Configurable visibility for soft-muted players |
+
 ## Unsuported plugins
 For various reasons, a plugin may remain unsupported for some time, or we may not have the means to make a hotfix or patch. Either way, it's important to know what doesn't work.
 
 | Plugin | Notes |
 |:---:|:---:|
-| [TownyChat](http://towny.palmergames.com/towny/townychat/) | Some text channels that should remain private are relayed to any bound channels. `Support coming soon`|
+| [TownyChat](http://towny.palmergames.com/towny/townychat/) | Some text channels that should remain private are relayed to any bound channels. `Support coming soon` |
 | [HeroChat 5](https://www.spigotmc.org/resources/herochat.19264/) ([and 6](https://www.spigotmc.org/resources/herochat-minecraft-chat-channels-50-off-for-1-12-release.34305/)) | Some text channels that should remain private are relayed to any bound channels. |
 | [Venture Chat](https://www.spigotmc.org/resources/venturechat.771/) | Some text channels that should remain private are relayed to any mound channels. |
