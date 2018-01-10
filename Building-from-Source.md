@@ -1,3 +1,5 @@
+Before you start building, please take note of our [known issues](https://github.com/CyR1en/Minecordbot/wiki/Building-from-Source#known-issues).
+
 ## Dependencies
 The only dependencies for building Minecordbot are the following:
 1. **Java 8 JDK** - [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html), [OpenJDK](http://openjdk.java.net/install/)
