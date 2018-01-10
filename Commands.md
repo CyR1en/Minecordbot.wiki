@@ -1,5 +1,5 @@
 # Commands
-Bellow you will find a non-exhaustive list of commands you can issue to the bot from either Discord or Minecraft. For an explanation of permission levels, as well as a list of nodes, please refer to [Permissions](https://github.com/CyR1en/Minecordbot-v2/wiki/Permissions).
+Bellow you will find a non-exhaustive list of commands you can issue to the bot from either Discord or Minecraft. For an explanation of permission levels, as well as a list of nodes, please refer to [Permissions](https://github.com/CyR1en/Minecordbot/wiki/Permissions).
 
 ## Discord Commands
 Usage: command_executor (default: ,) + command.  

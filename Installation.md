@@ -3,9 +3,9 @@
 MineCordBot is both a Discord bot, and a plugin for Minecraft servers. Being such, it will require configuration on both ends. Hopefully, this guide will help you get up and running smoothly
 
 #### Table of Contents
-1.  [Creating the Bot User](https://github.com/CyR1en/Minecordbot-v2/wiki/Installation/#creating-the-bot-user)
-1.  [Inviting the Bot User to your Discord Server](https://github.com/CyR1en/Minecordbot-v2/wiki/Installation/#inviting-the-bot-user-to-your-discord-server)
-1.  [Installing the MineCordBot Plugin](https://github.com/CyR1en/Minecordbot-v2/wiki/Installation/#installing-the-minecordbot-plugin)
+1.  [Creating the Bot User](https://github.com/CyR1en/Minecordbot/wiki/Installation/#creating-the-bot-user)
+1.  [Inviting the Bot User to your Discord Server](https://github.com/CyR1en/Minecordbot/wiki/Installation/#inviting-the-bot-user-to-your-discord-server)
+1.  [Installing the MineCordBot Plugin](https://github.com/CyR1en/Minecordbot/wiki/Installation/#installing-the-minecordbot-plugin)
 
 ## Creating the Bot User
 
@@ -38,7 +38,7 @@ MineCordBot is both a Discord bot, and a plugin for Minecraft servers. Being suc
 
 ## Installing the MineCordBot plugin
 1.  Grab the latest version of the plugin from [Spigot](https://www.spigotmc.org/resources/minecordbot.30725/) repositories. You can also check the _announcements channel_ in our [Discord Server](https://discord.gg/bETVHje)
-    *   Alternatively, you can choose to [build the bot from source](https://github.com/CyR1en/Minecordbot-v2/wiki/Building-from-Source).
+    *   Alternatively, you can choose to [build the bot from source](https://github.com/CyR1en/Minecordbot/wiki/Building-from-Source).
 
 1.  Place the `MineCordBot.jar` you downloaded into your server's _plugins_ directory.
 
@@ -48,4 +48,4 @@ MineCordBot is both a Discord bot, and a plugin for Minecraft servers. Being suc
     *   We recommend against using Window's Notpad for working with json - [Atom](https://atom.io/), [Notepad++](https://notepad-plus-plus.org/), and [Sublime Text](http://www.sublimetext.com/) are good alternatives.
 
 1.  Save, and upload (if necessary), the changed configurations and restart your server.  
-    You can refer to our [Configuration](https://github.com/CyR1en/Minecordbot-v2/wiki/Configuration) page for help.
+    You can refer to our [Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration) page for help.
