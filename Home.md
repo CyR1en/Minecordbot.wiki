@@ -5,7 +5,7 @@ This wiki will help you configure, install, and troubleshoot issues with MineCor
 MineCordBot is a plugin for Bukkit-based Minecraft servers (Spigot, CraftBukkit, etc.), and Discord. It allows Discord and Minecraft users to communicate with each other. It also allows logging commands, private chats and more on your Discord server. Users with the proper access can also send commands to the Minecraft server from Discord.
 
 ## Installation
-Installation of MineCordBot is pretty straight forward. Instructions can be found on the  [Installation](https://github.com/CyR1en/Minecordbot-v2/wiki/Installation) page.
+Installation of MineCordBot is pretty straight forward. Instructions can be found on the  [Installation](https://github.com/CyR1en/Minecordbot/wiki/Installation) page.
 
 It covers things such as:
 * Creating the Discord App
@@ -13,16 +13,16 @@ It covers things such as:
 * And installing the plugin to the Minecraft server
 
 ## Configuration
-Configuration instructions are on the [Configuration](https://github.com/CyR1en/Minecordbot-v2/wiki/Configuration) page.
+Configuration instructions are on the [Configuration](https://github.com/CyR1en/Minecordbot/wiki/Configuration) page.
 
 ## Commands
-A list of commands that you can use, see the [Commands](https://github.com/CyR1en/Minecordbot-v2/wiki/Commands) page.
+A list of commands that you can use, see the [Commands](https://github.com/CyR1en/Minecordbot/wiki/Commands) page.
 
 ## Permissions
-An explanation of how Permission Levels work, as well as a list of  nodes are on the [Permissions](https://github.com/CyR1en/Minecordbot-v2/wiki/Permissions) page.
+An explanation of how Permission Levels work, as well as a list of  nodes are on the [Permissions](https://github.com/CyR1en/Minecordbot/wiki/Permissions) page.
 
 ## Compatibility
-A list of known plugins that both work, or do not, with MineCordBot is available on the [Compatibility](https://github.com/CyR1en/Minecordbot-v2/wiki/Compatibility) page. As compatibility is somewhat volatile, it may not represent accurate information.
+A list of known plugins that both work, or do not, with MineCordBot is available on the [Compatibility](https://github.com/CyR1en/Minecordbot/wiki/Compatibility) page. As compatibility is somewhat volatile, it may not represent accurate information.
 
 ## Building from Source
-You can build MineCordBot from source, if you wish. This may let you use features not offered in the most recent compiled builds. If you find a bug, please let us know. [Build Instructions](https://github.com/CyR1en/Minecordbot-v2/wiki/Building-from-Source)
+You can build MineCordBot from source, if you wish. This may let you use features not offered in the most recent compiled builds. If you find a bug, please let us know. [Build Instructions](https://github.com/CyR1en/Minecordbot/wiki/Building-from-Source)
