@@ -1,13 +1,13 @@
 > Before you start building, please take note of our [known issues](https://github.com/CyR1en/Minecordbot/wiki/Building-from-Source#known-issues).
 
 ## Dependencies
-The only dependencies for building Minecordbot are the following:
+The only dependencies for building MineCordBot are the following:
 1. **Java 8 JDK** - [Oracle](http://www.oracle.com/technetwork/java/javase/downloads/index.html), [OpenJDK](http://openjdk.java.net/install/)
-2. [**BuildTools**](https://www.spigotmc.org/wiki/buildtools/) - (Semi-optional) Only needed for older versions of Minecordbot prior to `2.2.0`.
+2. [**BuildTools**](https://www.spigotmc.org/wiki/buildtools/) - (Semi-optional) Only needed for older versions of MineCordBot prior to `2.2.0`.
 3. [**Git**](http://git-scm.org) / [**Git for Windows**](http://gitforwindows.org) - (Optional) Explicitly required by BuildTools, useful for cloning.
 
 ## Building Minecordbot
-To build Minecordbot you will need to clone the repository, or download an archive from the releases page. After that, you will need to run the build through the included Gradle Wrapper.
+To build MineCordBot you will need to clone the repository, or download an archive from the releases page. After that, you will need to run the build through the included Gradle Wrapper.
 
 1.  Using your terminal (or GitBash), navigate to the directory you want to clone the repository. From here, you'll need to clone the repository as it shows on GitHub.
     ```bash
@@ -46,8 +46,8 @@ There are two automated scripts available in the repository that wrap around the
     *   Allows reading the output if launched from a Graphical interface.
 
 ## BuildTools Instructions
-> Since Minecordbot Version 2.2.0, **Spigot's BuildTools is no longer required**. Versions prior to this release required BuildTools to be ran at least once, against the Spigot 1.12 (`--rev 1.12.1`.) Please see the documentation linked: [BuildTools Wiki](https://www.spigotmc.org/wiki/buildtools/).
+> Since MineCordBot Version 2.2.0, **Spigot's BuildTools is no longer required**. Versions prior to this release required BuildTools to be ran at least once, against the Spigot 1.12 (`--rev 1.12.1`.) Please see the documentation linked: [BuildTools Wiki](https://www.spigotmc.org/wiki/buildtools/).
 
 ## Known Issues
 *   Gradle will not grab all the files generated or pulled in by BuildTools when using the Windows Linux Subsystem.
-*   Versions of Minecordbot before 2.1.0 do not support Discord's Channel Categories, and will treat them as channels. Building a pre-2.1.0 version is not recommended.
+*   Versions of MineCordBot before 2.1.0 do not support Discord's Channel Categories, and will treat them as channels. Building a pre-2.1.0 version is not recommended.
