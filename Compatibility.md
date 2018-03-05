@@ -17,7 +17,7 @@ Here is a list of supported plugins. It's not complete, but these _have_ been co
 | [mcMMO](www.spigotmc.org/resources/mcmmo.2445/) | 1.5.09-SNAPSHOT + | Added mcMMO admin/party chat support |
 | [FactionChat](https://www.spigotmc.org/resources/factionchat.13562/) | 1.10.7+ | Hide private chats |
 | [GriefPrevention](https://www.spigotmc.org/resources/griefprevention.1884/) | 16.7.1+ | Configurable visibility for soft-muted players |
-| [Venture Chat](https://www.spigotmc.org/resources/venturechat.771/) |
+| [Venture Chat](https://www.spigotmc.org/resources/venturechat.771/) | 2.2.1+ | 
 
 ## Unsuported plugins
 For various reasons, a plugin may remain unsupported for some time, or we may not have the means to make a hotfix or patch. Either way, it's important to know what doesn't work.
