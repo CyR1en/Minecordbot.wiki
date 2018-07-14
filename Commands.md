@@ -4,19 +4,19 @@ Bellow you will find a non-exhaustive list of commands you can issue to the bot 
 ## Discord Commands
 Usage: command_executor (default: ,) + command.  
 Arguments:
-<> - Required Arguments
+\<\> - Required Arguments
 [] - Optional Argument
 
 *   ,help
-    *   Do <Command> help for a detailed help.
+    *   Do \<Command\> help for a detailed help.
     *   Lists all the commands you can do from Discord
     *   Will show specific help for a given command.
-*   ,setavatar <URL>
+*   ,setavatar \<URL\>
     *   Change the bot's avatar.
-*   ,setgame <string>
+*   ,setgame \<string\>
     *   Tells the bot what to say that it's "playing" in the member's list.
-*   ,setusername <username>
-    *   Change the bot's Username (e.g.: MineCordBot > McMessenger)
+*   ,setusername \<username\>
+    *   Change the bot's Username (e.g.: MineCordBot \> McMessenger)
     *   Important: Limited to two changes/hr.
 *   ,ping
     *   Test the responsiveness of the bot.
@@ -25,21 +25,21 @@ Arguments:
     *   Reload config.json.
 *   ,ls
     *   Lists online players in the Minecraft server.
-*   ,mcmd <command>
+*   ,mcmd \<command\>
     *   Pass a command to Minecraft.
 *   ,info
     *   Print information about the bot.
-*   ,textchannel <list|add|remove> <textchannel id>
+*   ,textchannel \<list|add|remove\> \<textchannel id\>
     *   List bound channels or bind/unbind a text channel.
-*   ,prefix <discord:minecraft> {replace} <new prefix>
+*   ,prefix \<discord:minecraft\> {replace} \<new prefix\>
     *   Check or edit prefixes of messages from Discord or Minecraft
-*   ,purge <number of message>
+*   ,purge \<number of message\>
     *   Delete a certain amount of previous messages.
-*   ,poll <question> or <question>|<option1>|<option2>...
+*   ,poll \<question\> or \<question\>|\<option1\>|\<option2\>...
     *   Make a quick poll.
-*   ,spoiler <text>
+*   ,spoiler \<text\>
     *   Make a forum style spoiler.
-*   ,eval <script>
+*   ,eval \<script\>
     *   Nashorn JavaScript evaluation.
 *   ,shutdown
     *   Shuts the bot down.
@@ -47,13 +47,13 @@ Arguments:
 _More commands to come._
 
 ## Minecraft Commands
-*   /dme <description>
+*   /dme \<description\>
     *   Just like /me, but connected to discord.
 *   /minecordbot reload
     *   Reload botConfig.yml
-*   /dcmd <discord command>
+*   /dcmd \<discord command\>
     *   Issue a discord command from in-game.
-*   /mcbsync <user id or user name>
+*   /mcbsync \<user id or user name\>
     *   First step on MCBSync.
-*   /syncconfirm <verification code>
+*   /syncconfirm \<verification code\>
     *   Confirmation command for MCBSync.
